@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FichoFácil · Vincular tu entidad</title>
+<style>
+  body { font: 17px/1.6 -apple-system, system-ui, sans-serif; max-width: 34rem; margin: 0 auto; padding: 2rem 1.2rem; color: #14213d; background: #fff; text-align: center; }
+  .codigo { font: bold 2rem/1.2 ui-monospace, monospace; letter-spacing: .1em; background: #eef3f9; border-radius: 12px; padding: .6rem 1rem; display: inline-block; margin: .5rem 0 1rem; }
+  a.boton { display: block; margin: .6rem auto; max-width: 18rem; padding: .8rem; border-radius: 10px; background: #1F4E79; color: #fff; text-decoration: none; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { body { color: #e8ecf5; background: #0f1830; } .codigo { background: #1b2848; } }
+</style>
+</head>
+<body>
+<h1>FichoFácil</h1>
+<p>Registro de jornada.</p>
+<div id="bloque" hidden>
+  <p>El código de tu entidad es:</p>
+  <div class="codigo" id="codigo"></div>
+  <p>Instala la app, ábrela y escribe este código (o escanea el QR desde la app).</p>
+</div>
+<a class="boton" href="https://apps.apple.com/es/search?term=FichoF%C3%A1cil">App Store (iPhone)</a>
+<a class="boton" href="https://play.google.com/store/apps/details?id=es.mjtbapps.fichajes">Google Play (Android)</a>
+<p><a href="privacidad.html">Política de privacidad</a></p>
+<script>
+  var c = new URLSearchParams(location.search).get("c");
+  if (c) {
+    c = c.replace(/[^0-9a-z]/gi, "").toUpperCase();
+    if (c) { document.getElementById("codigo").textContent = c; document.getElementById("bloque").hidden = false; }
+  }
+</script>
+</body>
+</html>
