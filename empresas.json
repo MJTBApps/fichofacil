@@ -1,3 +1,4 @@
 {
-  "LAFONT": { "nombre": "Ajuntament de La Font de la Figuera", "url": "https://fichofacil.lafontdelafiguera.es" }
+  "LAFONT": { "nombre": "Ajuntament de La Font de la Figuera", "url": "https://fichofacil.lafontdelafiguera.es" },
+  "COR": { "nombre": "Consorci de Residus", "url": "https://fichofacil.consorciresidus.org" }
 }
